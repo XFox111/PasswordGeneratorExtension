@@ -29,7 +29,7 @@
 		"@typescript-eslint/eslint-plugin": "^8.74.0",
 		"@typescript-eslint/parser": "^8.74.0",
 		"@wxt-dev/module-react": "^1.2.2",
-		"eslint": "^10.15.0",
+		"eslint": "^10.16.0",
 		"globals": "^17.14.0",
 		"typescript": "^6.0.3",
 		"wxt": "^0.21.5"
