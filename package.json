@@ -16,7 +16,7 @@
 	},
 	"dependencies": {
 		"@fluentui/react-components": "^9.75.3",
-		"@fluentui/react-icons": "^2.0.347",
+		"@fluentui/react-icons": "^2.0.348",
 		"@wxt-dev/i18n": "^0.2.9",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1",
@@ -26,11 +26,11 @@
 		"@eslint/js": "^10.0.1",
 		"@types/react": "^19.3.3",
 		"@types/react-dom": "^19.3.0",
-		"@typescript-eslint/eslint-plugin": "^8.74.0",
+		"@typescript-eslint/eslint-plugin": "^8.79.0",
 		"@typescript-eslint/parser": "^8.74.0",
 		"@wxt-dev/module-react": "^1.2.2",
-		"eslint": "^10.16.0",
-		"globals": "^17.14.0",
+		"eslint": "^10.17.0",
+		"globals": "^17.15.1",
 		"typescript": "^6.0.3",
 		"wxt": "^0.21.5"
 	},
